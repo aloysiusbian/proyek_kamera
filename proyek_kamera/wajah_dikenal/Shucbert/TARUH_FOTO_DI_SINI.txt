@@ -1,0 +1,3 @@
+Simpan foto Shucbert (.jpg/.png) di folder ini, atau jalankan: python ambil_foto.py
+Satu foto hanya satu wajah, terang dan tajam, tanpa masker.
+Sudut: depan, kiri, kanan, atas, bawah (maksimal sekitar 30 derajat).
